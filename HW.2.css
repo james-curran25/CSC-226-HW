@@ -1,0 +1,51 @@
+h1{
+    color: lightblue;
+    font-size: 25px;
+}
+
+p{
+    color: black;
+    font-size: 15px;
+    background-color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    line-height: 150px;
+    padding: 3px;
+}
+.box-demo {
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid black;
+    background-color: lightblue;
+}
+
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.profile-image img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.profile-text {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .profile-container {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        text-align: left;
+    }
+
+    .profile-image {
+        margin-right: 20px;
+    }
+}
